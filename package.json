@@ -1,0 +1,9 @@
+{
+  "name": "fit-column-card",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --check fit-column-card.js && node --test"
+  }
+}
